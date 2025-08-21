@@ -54,7 +54,7 @@ A powerful chatbot implementation using Streamlit for the frontend, Ollama's Vis
 1. Clone the repository:
 ```bash
 git clone <your-repo-url>
-cd supra_per
+cd Chatbot_assessment
 ```
 
 2. Install the required dependencies:
