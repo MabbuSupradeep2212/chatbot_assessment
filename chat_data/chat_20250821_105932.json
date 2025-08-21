@@ -1,0 +1,18 @@
+[
+  {
+    "conversation_id": "20250821_105932",
+    "timestamp": "2025-08-21T10:59:43.319735",
+    "role": "user",
+    "content": "hi",
+    "image_data": null,
+    "file_text": null
+  },
+  {
+    "conversation_id": "20250821_105932",
+    "timestamp": "2025-08-21T10:59:43.656077",
+    "role": "assistant",
+    "content": "It looks like we're starting with a friendly hello! What's on your mind, or would you like to chat about something in particular?",
+    "image_data": null,
+    "file_text": null
+  }
+]
